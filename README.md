@@ -36,7 +36,7 @@ Desarrollada como material de apoyo para la asignatura Planeación y Programaci�
 
 ## Encuéntrame en
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Valeria%20Herrera-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valeriaherreraarbole­da)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Valeria%20Herrera-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/valeriaherreraarboleda/)
 
 ---
 
